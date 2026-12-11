@@ -22,6 +22,10 @@ Tools Used
 
 \- Matplotlib
 
+\- seaborn
+
+\- SQL (MySQL)
+
 \- Jupyter Notebook
 
 
