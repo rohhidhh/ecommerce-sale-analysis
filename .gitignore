@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+reports/
+.ipynb_checkpoints/
+
+# never commit raw data or database files
+*.csv
+*.csv.zip
+*.sqlite
+*.db
+.env
